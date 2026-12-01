@@ -1,14 +1,20 @@
 {
-  "config_version": "2026-11-01T10",
+  "config_version": "2026-12-01T20",
   "source": {
     "file": "",
     "url": "https://www.mchose.com.cn/",
-    "web_version": "v3.17.3"
+    "web_version": "v3.21.17"
   },
   "devices": {
+    "0B05:19AF": {
+      "name": "ASUS AURA MAINBOARD",
+      "deviceType": "mouse",
+      "mode": "USB"
+    },
     "0E6A:0111": {
       "name": "G20",
-      "deviceType": "speaker",
+      "deviceType": "keyboard",
+      "driver": "dje",
       "mode": "USB",
       "ambiguous": true,
       "conflicts": ["G20 PRO"]
@@ -39,7 +45,7 @@
     },
     "291D:385D": {
       "name": "G9 PRO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB",
       "ambiguous": true,
       "conflicts": ["S9 PRO", "V9", "V9 PRO"]
@@ -97,7 +103,7 @@
       "mode": "2.4G"
     },
     "3837:1001": {
-      "name": "K7 Ultra",
+      "name": "K7 ULTRA",
       "deviceType": "mouse",
       "mode": "2.4G"
     },
@@ -128,7 +134,7 @@
       "conflicts": ["A5 ultra", "G3 Ultra 4K"]
     },
     "3837:1012": {
-      "name": "MagDock",
+      "name": "MAGDOCK",
       "deviceType": "dock",
       "mode": "USB"
     },
@@ -140,8 +146,8 @@
       "conflicts": [
         "A5 V3 Ultra+",
         "A5 V3 Ultra+(3955)",
+        "A7 Magnetic",
         "A7 V3",
-        "A7 V3 Magnetic",
         "A7 V3 Ultra+",
         "A7 V3-X",
         "K5 Pro",
@@ -159,6 +165,10 @@
       "ambiguous": true,
       "receiverMatch": "regex",
       "candidates": [
+        {
+          "name": "G87 V3",
+          "receiverProductName": "MCHOSE G87 V3 2.4G"
+        },
         {
           "name": "G98 V3",
           "receiverProductName": "MCHOSE G98 V3 2.4G"
@@ -184,6 +194,10 @@
       "receiverMatch": "regex",
       "candidates": [
         {
+          "name": "G87 V3",
+          "receiverProductName": "MCHOSE G87 V3 2.4G"
+        },
+        {
           "name": "G98 V3",
           "receiverProductName": "MCHOSE G98 V3 2.4G"
         },
@@ -202,8 +216,8 @@
       "conflicts": [
         "A5 V3 Ultra+",
         "A5 V3 Ultra+(3955)",
+        "A7 Magnetic",
         "A7 V3",
-        "A7 V3 Magnetic",
         "A7 V3 Ultra+",
         "A7 V3-X",
         "K5 Pro",
@@ -242,7 +256,7 @@
         "G3 Mouse 8K",
         "G3 Ultra 4K",
         "G3 Ultra 8K",
-        "K7 Ultra",
+        "K7 ULTRA",
         "L7",
         "L7 Pro",
         "L7 Ultra",
@@ -253,7 +267,7 @@
       ]
     },
     "3837:1021": {
-      "name": "K7 Ultra",
+      "name": "K7 ULTRA",
       "deviceType": "mouse",
       "mode": "2.4G",
       "ambiguous": true,
@@ -389,6 +403,18 @@
     },
     "3837:2026": {
       "name": "G98 V3",
+      "deviceType": "keyboard",
+      "driver": "dje",
+      "mode": "USB"
+    },
+    "3837:2029": {
+      "name": "G87 V3",
+      "deviceType": "keyboard",
+      "driver": "glw",
+      "mode": "USB"
+    },
+    "3837:202A": {
+      "name": "G87 V3",
       "deviceType": "keyboard",
       "driver": "dje",
       "mode": "USB"
@@ -724,7 +750,7 @@
       "mode": "2.4G"
     },
     "3837:403F": {
-      "name": "A7 V3 Magnetic",
+      "name": "A7 Magnetic",
       "deviceType": "mouse",
       "mode": "2.4G"
     },
@@ -744,7 +770,7 @@
       "mode": "2.4G"
     },
     "3837:4150": {
-      "name": "K7 Ultra",
+      "name": "K7 ULTRA",
       "deviceType": "mouse",
       "mode": "2.4G"
     },
@@ -770,12 +796,13 @@
     },
     "3837:6003": {
       "name": "K20 PRO",
-      "deviceType": "speaker",
+      "deviceType": "keyboard",
+      "driver": "dje",
       "mode": "USB"
     },
     "3837:6008": {
       "name": "V9 TURBO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "3837:6009": {
@@ -785,29 +812,29 @@
     },
     "3837:600A": {
       "name": "V9 TURBO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "3837:600D": {
       "name": "V9 TURBO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "3837:6011": {
-      "name": "V9 PRO 2",
-      "deviceType": "headset",
+      "name": "G9 V2-II",
+      "deviceType": "mouse",
       "mode": "USB",
       "ambiguous": true,
-      "conflicts": ["G9 V2-II"]
+      "conflicts": ["V9 PRO 2"]
     },
     "3837:6013": {
       "name": "R9",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "3837:6045": {
       "name": "X9",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "3837:6047": {
@@ -823,12 +850,14 @@
     },
     "3837:60C4": {
       "name": "K20",
-      "deviceType": "speaker",
+      "deviceType": "keyboard",
+      "driver": "dje",
       "mode": "USB"
     },
     "3837:60C6": {
       "name": "K20 GT",
-      "deviceType": "speaker",
+      "deviceType": "keyboard",
+      "driver": "dje",
       "mode": "USB"
     },
     "3837:8080": {
@@ -1000,22 +1029,22 @@
     },
     "41E4:3201": {
       "name": "V9",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "41E4:3202": {
       "name": "V9 PRO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "41E4:3402": {
       "name": "S9 PRO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "41E4:3502": {
       "name": "G9 PRO",
-      "deviceType": "headset",
+      "deviceType": "mouse",
       "mode": "USB"
     },
     "5253:1020": {
@@ -1023,10 +1052,10 @@
       "deviceType": "mouse",
       "mode": "2.4G",
       "ambiguous": true,
-      "conflicts": ["A7 V2 Ultra+", "K7 Ultra"]
+      "conflicts": ["A7 V2 Ultra+", "K7 ULTRA"]
     },
     "5253:1021": {
-      "name": "K7 Ultra",
+      "name": "K7 ULTRA",
       "deviceType": "mouse",
       "mode": "2.4G"
     }
