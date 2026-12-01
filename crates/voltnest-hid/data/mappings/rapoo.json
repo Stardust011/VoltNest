@@ -1,9 +1,9 @@
 {
-  "config_version": "2026-11-01T10",
+  "config_version": "2026-12-01T20",
   "source": {
     "file": "",
     "url": "https://hub.rapoo.cn/",
-    "web_version": "BNoOd8Jm"
+    "web_version": "HdBNvFCk"
   },
   "devices": {
     "24AE:1410": {
@@ -562,6 +562,13 @@
     "24AE:1B21": {
       "name": "VT2 RT MASTER V2",
       "deviceType": "mouse",
+      "mode": "2.4G",
+      "driver": "LM20RT",
+      "channels": ["china_game", "global"]
+    },
+    "24AE:1B24": {
+      "name": "VT2 RT NANO",
+      "deviceType": "dongle",
       "mode": "2.4G",
       "driver": "LM20RT",
       "channels": ["china_game", "global"]
