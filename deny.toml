@@ -10,8 +10,9 @@ targets = [
 version = 2
 unmaintained = "all"
 # These are transitive dependencies with no maintained compatible replacement
-# in the current Slint/Tauri Linux stacks; keep checking all other advisories.
+# in the current Slint/Tauri stacks; keep checking all other advisories.
 ignore = [
+  "RUSTSEC-2026-0543", # chrono is unmaintained; Slint has no safe replacement yet
   "RUSTSEC-2024-0370", # proc-macro-error
   "RUSTSEC-2026-0192", # ttf-parser
   "RUSTSEC-2026-0370", # zvariant
